@@ -30,7 +30,7 @@ const FALLBACK_SERVICES: ServiceItem[] = [
     description:
       'Produção completa em contrato: prévia de maquiagem e penteado, sala reservada em Campina Grande, colocação do véu e auxílio ao vestir.',
     highlights: ['Data garantida em contrato', 'Prévia inclusa', 'Sala reservada para making of'],
-    image_url: assetUrl('/images/curated/thamires-rosary.jpg'),
+    image_url: '/images/curated/thamires-rosary.jpg',
   },
 ];
 

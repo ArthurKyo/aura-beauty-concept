@@ -12,7 +12,6 @@ import {
   type ServiceItem,
   type Transaction,
 } from './api';
-import { assetUrl } from './assets';
 
 const DEMO_STORAGE_KEY = 'aura_beauty_ghpages_demo_v1';
 const DEMO_TOKEN = 'aura-demo-owner-session';
@@ -87,7 +86,7 @@ function createInitialState(): DemoState {
       description:
         'Produção completa em contrato: prévia de maquiagem e penteado, sala reservada em Campina Grande, colocação do véu e auxílio ao vestir.',
       highlights: ['Data garantida em contrato', 'Prévia inclusa', 'Sala reservada para making of'],
-      image_url: assetUrl('/images/curated/thamires-rosary.jpg'),
+      image_url: '/images/curated/thamires-rosary.jpg',
     },
     {
       id: 2,
@@ -99,7 +98,7 @@ function createInitialState(): DemoState {
       description:
         'Pele bem preparada, leve e duradoura para casamentos, formaturas e ensaios, com acabamento que fotografa bonito sob flash ou luz natural.',
       highlights: ['Preparação de pele completa', 'Cílios postiços inclusos', 'Longa duração'],
-      image_url: assetUrl('/images/curated/editorial-edilleny.jpg'),
+      image_url: '/images/curated/editorial-edilleny.jpg',
     },
     {
       id: 3,
@@ -111,7 +110,7 @@ function createInitialState(): DemoState {
       description:
         'Coques polidos, semipresos ou ondas soltas com movimento natural e fixação firme para aguentar toda a cerimônia e a festa.',
       highlights: ['Proteção térmica', 'Fixação confortável', 'Acabamento limpo'],
-      image_url: assetUrl('/images/curated/social-karina.jpg'),
+      image_url: '/images/curated/social-karina.jpg',
     },
     {
       id: 4,
@@ -123,7 +122,7 @@ function createInitialState(): DemoState {
       description:
         'Aplicação fio a fio leve e personalizada para destacar o olhar no dia a dia ou em eventos, respeitando a saúde dos fios naturais.',
       highlights: ['Desenho sob medida', 'Fios ultraleves', 'Higienização prévia'],
-      image_url: assetUrl('/images/curated/cilios-macro.jpg'),
+      image_url: '/images/curated/cilios-macro.jpg',
     },
     {
       id: 5,
@@ -135,7 +134,7 @@ function createInitialState(): DemoState {
       description:
         'Alinhamento e design que respeitam o desenho natural do rosto, com hidratação dos fios para um acabamento limpo e harmônico.',
       highlights: ['Design personalizado', 'Hidratação dos fios', 'Acabamento natural'],
-      image_url: assetUrl('/images/curated/editorial-edilleny-2.jpg'),
+      image_url: '/images/curated/editorial-edilleny-2.jpg',
     },
     {
       id: 6,
@@ -147,7 +146,7 @@ function createInitialState(): DemoState {
       description:
         'Combo integrado de maquiagem social e penteado no mesmo horário, pensado para madrinhas, mães de noivos e formandas.',
       highlights: ['Maquiagem + penteado', 'Teste de tom de pele', 'Batom de retoque'],
-      image_url: assetUrl('/images/curated/social-ste.jpg'),
+      image_url: '/images/curated/social-ste.jpg',
     },
   ];
 
@@ -839,10 +838,10 @@ function loadState(): DemoState {
     if (raw) {
       const parsed = JSON.parse(raw) as DemoState;
       if (parsed && Array.isArray(parsed.services) && Array.isArray(parsed.appointments)) {
-        // Ensure service image URLs always match current BASE_URL
+        // Normalize any previously saved localStorage demo URLs back to clean relative "/images/..."
         parsed.services = parsed.services.map((s) => ({
           ...s,
-          image_url: assetUrl(s.image_url.replace(/^\/aura-beauty-concept\//, '/')),
+          image_url: s.image_url.replace(/^(\/aura-beauty-concept)+/, ''),
         }));
         return parsed;
       }
