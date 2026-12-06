@@ -1,0 +1,239 @@
+/* ==========================================================================
+   Aura Beauty Concept — Quiet Editorial Opening & Motion Utilities
+   ========================================================================== */
+
+.motion-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.motion-mask__inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.hairline-draw {
+  height: 1px;
+  width: 100%;
+  transform-origin: left center;
+}
+
+.hairline-draw--dark {
+  background: var(--hairline-strong);
+}
+
+.hairline-draw--paper {
+  background: var(--paper-hairline-strong);
+}
+
+/* ---------- Quiet-Luxury Opening Stage ---------- */
+
+.ritual-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #080606;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  will-change: clip-path;
+}
+
+.ritual-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: radial-gradient(rgba(245, 239, 234, 0.85) 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+}
+
+.ritual-bar {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ritual-bar--top {
+  top: clamp(1.35rem, 3vh, 2.2rem);
+}
+
+.ritual-meta {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(245, 239, 234, 0.5);
+}
+
+.ritual-skip {
+  padding: 0.35rem 0;
+  border: 0;
+  border-bottom: 1px solid rgba(245, 239, 234, 0.35);
+  background: transparent;
+  color: rgba(245, 239, 234, 0.75);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.ritual-skip:hover {
+  color: #f5efea;
+  border-bottom-color: #f5efea;
+}
+
+.ritual-center {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  padding: 0 1.5rem;
+}
+
+/* Sharp 3:4 Editorial Film Plate (No Canva Arch, No Corner Viewfinder Gimmicks) */
+.ritual-plate {
+  width: clamp(210px, 24vw, 275px);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #14100f;
+}
+
+.ritual-plate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+/* Solid Crisp Ivory Monogram — No Metallic Gradient Text */
+.ritual-monogram-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ritual-wordmark-stage {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 clamp(2rem, 5vw, 3.6rem);
+}
+
+.ritual-swash-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ritual-letters {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: baseline;
+  gap: clamp(0.4rem, 1.4vw, 1.1rem);
+  padding: 0.1rem 0.35rem;
+}
+
+.ritual-letter-mask {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.ritual-letter {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(3.8rem, 8.8vw, 7rem);
+  font-weight: 400;
+  line-height: 0.96;
+  color: #f5efea;
+}
+
+.ritual-sub-row {
+  margin-top: 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: min(310px, 76vw);
+}
+
+.ritual-hairline {
+  flex: 1;
+  height: 1px;
+  background: rgba(196, 162, 147, 0.45);
+}
+
+.ritual-sub-beauty {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #c9a796;
+  padding-left: 0.36em;
+}
+
+.ritual-sub-concept {
+  margin-top: 0.28rem;
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  color: rgba(245, 239, 234, 0.62);
+  padding-left: 0.42em;
+}
+
+.ritual-thread {
+  width: 1px;
+  height: 26px;
+  margin: 1.25rem 0 0.85rem;
+  background: rgba(196, 162, 147, 0.48);
+  transform-origin: top center;
+}
+
+.ritual-signature-mask {
+  overflow: hidden;
+  padding-bottom: 0.12rem;
+}
+
+.ritual-signature {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.7vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #f5efea;
+}
+
+.ritual-signature__prefix {
+  font-style: italic;
+  color: #c9a796;
+}
+
+.ritual-signature__name {
+  letter-spacing: 0.02em;
+}
+
+.footer-replay-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ivory-soft);
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-align: left;
+  transition: color 0.2s;
+}
+
+.footer-replay-btn:hover {
+  color: var(--cashmere-bright);
+}

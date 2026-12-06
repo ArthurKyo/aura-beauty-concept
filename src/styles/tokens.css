@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Aura Beauty Concept — Design Tokens & Base Reset
+   Aesthetic: Obsidian Chiaroscuro × Warm Cotton-Ivory × Cashmere Taupe
+   ========================================================================== */
+
+:root {
+  /* Core Dark Luxury Palette */
+  --obsidian: #060506;
+  --noir: #0b0909;
+  --espresso: #14100f;
+  --espresso-elevated: #1d1715;
+  --cashmere: #b59587;
+  --cashmere-bright: #cfb4a7;
+  --cashmere-deep: #8b695b;
+  --ivory: #f4ede8;
+  --ivory-soft: #e5dbd4;
+  --ivory-muted: #b8aaa2;
+  --ivory-dim: #82736c;
+
+  /* Luminous Atelier Paper Palette (matches @aurabeautyconcept_ official logo) */
+  --paper: #f3ece6;
+  --paper-warm: #ebe2da;
+  --paper-card: #f8f3ef;
+  --ink: #1b1311;
+  --ink-soft: #433530;
+  --ink-muted: #6f5d56;
+  --paper-hairline: rgba(27, 19, 17, 0.14);
+  --paper-hairline-strong: rgba(27, 19, 17, 0.28);
+
+  /* Architectural Hairlines (Dark surfaces) */
+  --hairline: rgba(181, 149, 135, 0.17);
+  --hairline-strong: rgba(181, 149, 135, 0.36);
+  --hairline-ivory: rgba(244, 237, 232, 0.16);
+
+  /* Semantic Muted Editorial Statuses (CRM) */
+  --sage: #8aa890;
+  --sage-bg: rgba(138, 168, 144, 0.13);
+  --amber: #d4aa75;
+  --amber-bg: rgba(212, 170, 117, 0.14);
+  --rose-clay: #de8d86;
+  --rose-clay-bg: rgba(222, 141, 134, 0.14);
+
+  /* Typography — Parisian Couture Editorial (Site) × Precision Executive OS (CRM) */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-crm: 'Geist', 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-crm-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tactile: cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  /* Spacing */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 3.8vw, 4rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--obsidian);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--obsidian);
+  color: var(--ivory);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--cashmere-bright);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--cashmere);
+  color: var(--obsidian);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
