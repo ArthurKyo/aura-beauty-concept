@@ -1,4 +1,5 @@
 import { AnimatedText, FadeIn, LuxuryAuraButton } from '../motion/MotionSitesPrimitives';
+import { assetUrl } from '../../lib/assets';
 import { AURA_INSTAGRAM_URL, AURA_WHATSAPP_URL } from '../../lib/format';
 
 interface AboutSectionProps {
@@ -17,7 +18,7 @@ export function AboutSection({ onOpenBooking }: AboutSectionProps) {
         <FadeIn delay={0} y={20} className="about-editorial__media">
           <figure className="about-editorial__main-photo">
             <img
-              src="/images/curated/samya-at-work-bw.jpg"
+              src={assetUrl('/images/curated/samya-at-work-bw.jpg')}
               alt="Samya Wanderley finalizando maquiagem de noiva no estúdio"
               loading="lazy"
             />
@@ -26,7 +27,7 @@ export function AboutSection({ onOpenBooking }: AboutSectionProps) {
 
           <figure className="about-editorial__side-photo">
             <img
-              src="/images/curated/samya-ceo.jpg"
+              src={assetUrl('/images/curated/samya-ceo.jpg')}
               alt="Samya Wanderley, fundadora do Aura Beauty Concept"
               loading="lazy"
             />

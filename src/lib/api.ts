@@ -153,7 +153,15 @@ export class ApiError extends Error {
   }
 }
 
+import { handleDemoRequest } from './demoBackend';
+
+const IS_DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true';
+
 async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
+  if (IS_DEMO_MODE) {
+    return handleDemoRequest<T>(path, options);
+  }
+
   const token = getStoredToken();
   const headers = new Headers(options.headers);
   if (options.body && !headers.has('Content-Type')) {

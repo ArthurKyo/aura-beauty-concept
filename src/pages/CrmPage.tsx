@@ -29,6 +29,7 @@ import {
 } from '../lib/api';
 import { formatDateBr } from '../lib/format';
 import { AuraWordmark } from '../components/AuraWordmark';
+import { assetUrl } from '../lib/assets';
 import { OverviewTab } from '../components/crm/OverviewTab';
 import { AppointmentsTab } from '../components/crm/AppointmentsTab';
 import { FinanceTab } from '../components/crm/FinanceTab';
@@ -226,7 +227,7 @@ export function CrmPage() {
           <div className="crm-sidebar__brand">
             <AuraWordmark compact tone="dark" />
             <div className="crm-owner-card">
-              <img src="/images/curated/samya-ceo.jpg" alt={user?.name ?? 'Samya Wanderley'} />
+              <img src={assetUrl('/images/curated/samya-ceo.jpg')} alt={user?.name ?? 'Samya Wanderley'} />
               <div>
                 <div className="crm-owner-card__name">{user?.name ?? 'Samya Wanderley'}</div>
                 <div className="crm-owner-card__role">{user?.role ?? 'CEO & Diretora Criativa'}</div>

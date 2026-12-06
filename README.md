@@ -7,10 +7,10 @@
 **Plataforma completa desenvolvida sob medida para o estúdio Aura Beauty Concept (Samya Wanderley — Campina Grande, PB):** vitrine editorial de alto padrão com portfólio real de noivas, simulador de contrato e agendamento online integrados em tempo real a um CRM executivo com agenda arrastável, faturamento e estoque.
 
 <p>
+  <a href="https://arthurkyo.github.io/aura-beauty-concept/"><img src="https://img.shields.io/badge/▶_Ver_site_ao_vivo-D6B9A9?style=for-the-badge&logoColor=140E0C" alt="Ver site ao vivo"></a>
+  <a href="https://arthurkyo.github.io/aura-beauty-concept/login"><img src="https://img.shields.io/badge/Abrir_CRM-8C6453?style=for-the-badge&logoColor=FFFFFF" alt="Abrir CRM"></a>
   <a href="#site-público"><img src="https://img.shields.io/badge/Site_Editorial-0A0808?style=for-the-badge&logoColor=F5EFEA" alt="Site Editorial"></a>
-  <a href="#crm-privativo"><img src="https://img.shields.io/badge/CRM_Executivo-8C6453?style=for-the-badge&logoColor=FFFFFF" alt="CRM Executivo"></a>
   <a href="#como-executar-localmente"><img src="https://img.shields.io/badge/Como_Executar-1C1513?style=for-the-badge&logoColor=F5EFEA" alt="Como Executar"></a>
-  <a href="#arquitetura"><img src="https://img.shields.io/badge/Arquitetura-D6B9A9?style=for-the-badge&logoColor=1C1513" alt="Arquitetura"></a>
 </p>
 
 <p>
@@ -39,7 +39,7 @@
 | 📊 **Gráficos com Motion** | Evolução de faturamento alternando entre **Barras** e **Curva** com tooltip flutuante, rosca (*donut*) por categoria sem clipping e meta mensal editável |
 | 💸 **Faturamento atômico e Estoque** | Concluir um atendimento lança a receita automaticamente no caixa em transação SQLite, com exportação `.csv`, alertas de reposição e histórico de clientes |
 
-> Desenvolvido sob medida para o estúdio **Aura Beauty Concept** (`@aurabeautyconcept_`, Campina Grande - PB). Todo pedido enviado pelo site público (agendamento comum ou consulta de Contrato de Noiva) aparece instantaneamente no CRM da proprietária via banco SQLite local.
+> **Demonstração online:** [arthurkyo.github.io/aura-beauty-concept](https://arthurkyo.github.io/aura-beauty-concept/) · **Acesso ao CRM:** [arthurkyo.github.io/aura-beauty-concept/login](https://arthurkyo.github.io/aura-beauty-concept/login) (clique em *Acesso de demonstração* → *Preencher credenciais* → *Entrar*). Na versão online do GitHub Pages, um motor local em `localStorage` reproduz todo o fluxo real (agendamentos, Contrato de Noiva, trava contra choque de horário `409`, arrastar na agenda, faturamento atômico e estoque) direto no navegador. Rodando localmente com `npm run dev`, o projeto conecta na API Express + banco SQLite real.
 
 ---
 

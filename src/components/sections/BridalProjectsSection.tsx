@@ -20,6 +20,7 @@ import {
   LuxuryAuraButton,
 } from '../motion/MotionSitesPrimitives';
 import { EDITORIAL_EASE } from '../motion/MotionPrimitives';
+import { assetUrl } from '../../lib/assets';
 
 interface FramedPhoto {
   src: string;
@@ -200,7 +201,7 @@ function StickyBridalCard({
                 aria-label={`Ver fotos de ${project.name}`}
               >
                 <img
-                  src={project.frames[0].src}
+                  src={assetUrl(project.frames[0].src)}
                   alt={project.frames[0].alt}
                   style={{ objectPosition: project.frames[0].objectPosition }}
                   loading="lazy"
@@ -213,7 +214,7 @@ function StickyBridalCard({
                 aria-label={`Ver fotos de ${project.name}`}
               >
                 <img
-                  src={project.frames[1].src}
+                  src={assetUrl(project.frames[1].src)}
                   alt={project.frames[1].alt}
                   style={{ objectPosition: project.frames[1].objectPosition }}
                   loading="lazy"
@@ -228,7 +229,7 @@ function StickyBridalCard({
               aria-label={`Abrir retrato de ${project.name}`}
             >
               <img
-                src={project.frames[2].src}
+                src={assetUrl(project.frames[2].src)}
                 alt={project.frames[2].alt}
                 style={{ objectPosition: project.frames[2].objectPosition }}
                 loading="lazy"
@@ -242,7 +243,7 @@ function StickyBridalCard({
               aria-label={`Abrir retrato em preto e branco de ${project.name}`}
             >
               <img
-                src={project.frames[3].src}
+                src={assetUrl(project.frames[3].src)}
                 alt={project.frames[3].alt}
                 style={{ objectPosition: project.frames[3].objectPosition }}
                 loading="lazy"
@@ -260,7 +261,7 @@ function StickyBridalCard({
                 aria-label={`Ver fotos de ${project.name}`}
               >
                 <img
-                  src={frame.src}
+                  src={assetUrl(frame.src)}
                   alt={frame.alt}
                   style={{ objectPosition: frame.objectPosition }}
                   loading="lazy"
@@ -413,7 +414,7 @@ export function BridalProjectsSection({
               <AnimatePresence mode="wait" custom={slideDir}>
                 <motion.img
                   key={activeLightboxPhoto.id}
-                  src={activeLightboxPhoto.src}
+                  src={assetUrl(activeLightboxPhoto.src)}
                   alt={`${activeLightboxPhoto.title} — ${activeLightboxPhoto.brideName}`}
                   initial={{ opacity: 0, x: slideDir * 32, scale: 0.98 }}
                   animate={{ opacity: 1, x: 0, scale: 1 }}

@@ -1,3 +1,5 @@
+import { assetUrl } from '../lib/assets';
+
 interface AuraWordmarkProps {
   compact?: boolean;
   showSeal?: boolean;
@@ -26,7 +28,7 @@ export function AuraWordmark({
     >
       {showSeal && (
         <img
-          src="/images/curated/logo-official.jpg"
+          src={assetUrl('/images/curated/logo-official.jpg')}
           alt=""
           aria-hidden="true"
           className="aura-logo-seal"

@@ -9,6 +9,7 @@ import {
 } from 'framer-motion';
 import { ArrowUpRight, Clock } from 'lucide-react';
 import type { ServiceItem } from '../../lib/api';
+import { assetUrl } from '../../lib/assets';
 import { formatCurrency, formatDuration } from '../../lib/format';
 import { FadeIn, GhostPillButton, LuxuryAuraButton } from '../motion/MotionSitesPrimitives';
 import { BridalContractSection } from '../BridalContractSection';
@@ -136,7 +137,7 @@ function RecedingProtocolCard({
       </div>
 
       <div className="protocol-deck-card__media">
-        <img src={service.image_url} alt={service.name} loading="lazy" />
+        <img src={assetUrl(service.image_url)} alt={service.name} loading="lazy" />
       </div>
 
       {!isLast && (

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { assetUrl } from '../../lib/assets';
 
 interface AuraIntroPreloaderProps {
   open: boolean;
@@ -11,9 +12,9 @@ const EASE_CURTAIN: [number, number, number, number] = [0.76, 0, 0.24, 1];
 const AURA_LETTERS = ['A', 'U', 'R', 'A'];
 
 const FILM_FRAMES = [
-  '/images/curated/lethycia-tiara-bw.jpg',
-  '/images/curated/samya-at-work-bw.jpg',
-  '/images/curated/hero-vitoria.jpg',
+  assetUrl('/images/curated/lethycia-tiara-bw.jpg'),
+  assetUrl('/images/curated/samya-at-work-bw.jpg'),
+  assetUrl('/images/curated/hero-vitoria.jpg'),
 ];
 
 /**

@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { ApiError } from '../lib/api';
+import { assetUrl } from '../lib/assets';
 import { AuraWordmark } from '../components/AuraWordmark';
 import { EDITORIAL_EASE } from '../components/motion/MotionPrimitives';
 
@@ -49,7 +50,7 @@ export function LoginPage() {
     <main className="login-page">
       <section className="login-visual" aria-hidden="true">
         <motion.img
-          src="/images/curated/lethycia-tiara-bw.jpg"
+          src={assetUrl('/images/curated/lethycia-tiara-bw.jpg')}
           alt=""
           className="login-visual__img"
           initial={{ scale: 1.08, opacity: 0 }}

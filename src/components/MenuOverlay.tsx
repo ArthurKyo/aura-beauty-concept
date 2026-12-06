@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { X } from 'lucide-react';
 import { AuraWordmark } from './AuraWordmark';
 import { AURA_INSTAGRAM_URL, AURA_WHATSAPP_URL } from '../lib/format';
+import { assetUrl } from '../lib/assets';
 import { EDITORIAL_EASE } from './motion/MotionPrimitives';
 
 interface MenuOverlayProps {
@@ -144,7 +145,7 @@ export function MenuOverlay({
                   transition={{ duration: 0.4, ease: EDITORIAL_EASE }}
                   style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}
                 >
-                  <img src={activePreview.image} alt={activePreview.label} />
+                  <img src={assetUrl(activePreview.image)} alt={activePreview.label} />
                   <div style={{ fontSize: '0.88rem', color: 'var(--ivory-muted)' }}>
                     {activePreview.caption}
                   </div>

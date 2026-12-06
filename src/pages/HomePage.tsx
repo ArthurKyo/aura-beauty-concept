@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { Play } from 'lucide-react';
 import { api, type ServiceItem } from '../lib/api';
+import { assetUrl } from '../lib/assets';
 import { AURA_INSTAGRAM_URL, AURA_WHATSAPP_URL } from '../lib/format';
 import type { BrideStoryId } from '../data/bridalPortfolio';
 import { AuraWordmark } from '../components/AuraWordmark';
@@ -29,7 +30,7 @@ const FALLBACK_SERVICES: ServiceItem[] = [
     description:
       'Produção completa em contrato: prévia de maquiagem e penteado, sala reservada em Campina Grande, colocação do véu e auxílio ao vestir.',
     highlights: ['Data garantida em contrato', 'Prévia inclusa', 'Sala reservada para making of'],
-    image_url: '/images/curated/thamires-rosary.jpg',
+    image_url: assetUrl('/images/curated/thamires-rosary.jpg'),
   },
 ];
 
@@ -250,7 +251,7 @@ export function HomePage() {
           >
             <figure className="ms-hero__plate">
               <motion.img
-                src="/images/curated/hero-vitoria.jpg"
+                src={assetUrl('/images/curated/hero-vitoria.jpg')}
                 alt="Maquiagem e penteado produzidos no Aura Beauty Concept"
                 style={{ y: heroPortraitY }}
                 fetchPriority="high"
